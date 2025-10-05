@@ -1,0 +1,142 @@
+
+.box { 
+  margin: 0px;    
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #eeeeee;
+}
+
+.Container {
+  width: 90%;
+  max-width: 470px;
+  background-color:rgb(72, 180, 192); 
+  color: #fff;
+  margin: 100px auto 0;
+  border-radius: 20px;
+  padding: 40px 35px;
+  /* box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1); */
+  text-align: center;
+  font-family: 'Arial', sans-serif;
+  font-size: 16px;
+  /* backgr; */
+  box-shadow: 0 0 5px rgb(red, green, blue) ;
+
+}
+
+.Search {
+    width: 100%;
+    display: flex;
+    text-align: center;
+    justify-content: space-between;
+    height: 50px;
+    
+  
+  
+  
+
+  
+}
+
+.Search input {
+  border: 0.5px solid #ccc;
+  outline: 0;
+  width: 100%;
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-size: 16px;
+  color: #555;
+  background: ebfffc;
+  flex: 1;
+  margin-right: 16px;
+  font-size: 18px;
+  border-radius: 20px;
+  /* opacity: 0.5; */
+  
+}
+
+.Search button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(58, 99, 145);
+  color: #fff;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 20px;
+   /* opacity: 0.5; */
+}
+ 
+.weather-icon {
+  width: 170px;
+  margin-top: 30px;
+}
+
+.weather h1 {
+  font-size: 80px;
+  font-weight: 500px;
+
+}
+
+.weather h2 {
+  font-size: 45px;
+  font-weight: 400px;
+  margin-top: -10px;
+}
+
+.details{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  margin-top: 50px;
+}
+
+.col {
+  display: flex;
+  align-items: center;
+  text-align: left;
+
+}
+
+.col img {
+  width: 40px;
+  margin-right: 10px;
+}
+
+.humidity, .wind {
+  font-size: 22px;
+}
+
+.weather{
+  display: none;
+}
+.Container:hover {
+  box-shadow: 2px 2px 20px rgb(0, 0, 0);
+}
+.search:hover{
+  box-shadow: 2px 2px 20px rgb(0, 0, 0);
+  transition: scale(1.2);
+   opacity: 1;
+}
+.search~.searchBtn:hover{
+  box-shadow: 2px 2px 20px rgb(8, 86, 104);
+  transition: scale(2);
+   opacity: 1;
+
+}
+.img1:hover{
+    transform: scale(2);
+
+
+}
+
+.error{
+  text-align: left;
+  margin-left: 10px;
+  font-size: 14px;
+  margin-top: 10px;
+  display: none;
+}
