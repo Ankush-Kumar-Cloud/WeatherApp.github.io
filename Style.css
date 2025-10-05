@@ -134,9 +134,9 @@ body {
 }
 
 .error{
-  text-align: left;
-  margin-left: 10px;
-  font-size: 14px;
-  margin-top: 10px;
   display: none;
+  color: red;
+  margin-top: 20px;
+  font-size: 20px;
+  
 }
